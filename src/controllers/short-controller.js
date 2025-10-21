@@ -27,7 +27,11 @@ export const urlShort = async (request, response) => {
       bigurl: bigUrl,
     });
     if (doc && doc._id) {
+<<<<<<< HEAD
       response.json({ shorturl: process.env.BASE_URL+"small/" + num });
+=======
+      response.json({ shortid: num });
+>>>>>>> 349ce0d (Reinitialized)
     } else {
       response.json({ error: "Something Went Wrong !" });
     }
